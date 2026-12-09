@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <rect width="1200" height="560" fill="#ffffff"/>
+
+  <text x="40" y="50" font-size="22" font-weight="600" fill="#0f172a">AI Native 四层结构与每日进化回路</text>
+  <text x="40" y="80" font-size="14" fill="#64748b">五个 Agent 各自判断自己的业务线，CEO 汇总裁决，人只处理三类升级。</text>
+
+  <!-- 采集层 -->
+  <rect x="40" y="110" width="260" height="190" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="60" y="148" font-size="17" font-weight="600" fill="#0f172a">采集层</text>
+  <text x="60" y="172" font-size="12.5" fill="#64748b">代码 · 定时巡检</text>
+  <text x="60" y="208" font-size="13" fill="#475569">消息 / 录音 / 平台后台 / 日程</text>
+  <text x="60" y="236" font-size="13" fill="#2563eb">→ 原始数据、卡片、指标</text>
+
+  <!-- 分析层 -->
+  <rect x="330" y="110" width="260" height="190" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="350" y="148" font-size="17" font-weight="600" fill="#0f172a">分析层</text>
+  <text x="350" y="172" font-size="12.5" fill="#64748b">五个 Agent · 并行调模型</text>
+  <text x="350" y="208" font-size="13" fill="#475569">电商 / 内容 / FDE / 命理 / 助理</text>
+  <text x="350" y="236" font-size="13" fill="#2563eb">→ 结论 / 依据 / 建议 / 置信度</text>
+
+  <!-- 裁决层 -->
+  <rect x="620" y="110" width="260" height="190" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="640" y="148" font-size="17" font-weight="600" fill="#0f172a">裁决层</text>
+  <text x="640" y="172" font-size="12.5" fill="#64748b">CEO Agent</text>
+  <text x="640" y="208" font-size="13" fill="#475569">合并重复 · 定级 · 派活</text>
+  <text x="640" y="236" font-size="13" fill="#2563eb">→ 必须人拍的事 + 裁决理由</text>
+
+  <!-- 人工层 -->
+  <rect x="910" y="110" width="260" height="190" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="930" y="148" font-size="17" font-weight="600" fill="#0f172a">人工层</text>
+  <text x="930" y="172" font-size="12.5" fill="#64748b">人 · 只处理三类</text>
+  <text x="930" y="208" font-size="13" fill="#475569">钱和合同 / 今天必须动 / 二选一</text>
+  <text x="930" y="236" font-size="13" fill="#2563eb">→ 拍板 / 否决 / 改判，反馈回模型</text>
+
+  <!-- 箭头 -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto">
+      <path d="M0,1 L8,5 L0,9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <line x1="302" y1="205" x2="324" y2="205" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="592" y1="205" x2="614" y2="205" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="882" y1="205" x2="904" y2="205" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 进化回路 -->
+  <rect x="40" y="345" width="1110" height="175" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-dasharray="6 4"/>
+  <text x="64" y="380" font-size="16" font-weight="600" fill="#0369a1">每天 19:00 · 进化回路</text>
+
+  <rect x="64" y="400" width="170" height="42" rx="9" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="149" y="426" font-size="13" fill="#075985" text-anchor="middle">八维体检</text>
+  <line x1="238" y1="421" x2="268" y2="421" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="272" y="400" width="170" height="42" rx="9" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="357" y="426" font-size="13" fill="#075985" text-anchor="middle">进化建议</text>
+  <line x1="446" y1="421" x2="476" y2="421" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="480" y="400" width="170" height="42" rx="9" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="565" y="426" font-size="13" fill="#075985" text-anchor="middle">台账</text>
+  <line x1="654" y1="421" x2="684" y2="421" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="688" y="400" width="170" height="42" rx="9" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="773" y="426" font-size="13" fill="#075985" text-anchor="middle">验收</text>
+  <line x1="862" y1="421" x2="892" y2="421" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="896" y="400" width="230" height="42" rx="9" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="1011" y="426" font-size="13" fill="#075985" text-anchor="middle">写回规则与代码</text>
+
+  <text x="64" y="478" font-size="13" fill="#0c4a6e">每条建议必须回答：改哪个文件、怎么验、谁来验。答不出来就不算建议。</text>
+  <text x="64" y="502" font-size="13" fill="#0c4a6e">模型挂了退回采集层展示；自动动作默认只建议不执行，对外动作永远需要人点。</text>
+</svg>
